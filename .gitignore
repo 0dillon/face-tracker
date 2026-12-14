@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+alerts/.audio_cache/
+alerts/.video_cache/
+alerts/*.mp4
+alerts/*.mov
+alerts/*.mkv
+alerts/*.webm
+alerts/*.avi
+models/efficientdet_lite0.tflite
+models/yolo11s.pt
